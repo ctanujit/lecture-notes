@@ -62,6 +62,7 @@ Lecture notes (prepared by me) on various topics are freely available here for d
 3. [Pattern Recognition](https://github.com/ctanujit/lecture-notes/blob/main/ML/Pattern%20Recognition.pdf)
 4. [Mathematics for Machine Learning by Stanford University](https://github.com/ctanujit/lecture-notes/blob/main/ML/Mathematics%20for%20Machine%20Learning%20by%20Stanford%20University.pdf)
 5. [Machine Learning by Stanford University](https://github.com/ctanujit/lecture-notes/blob/main/ML/Machine%20Learning%20by%20Stanford%20University.pdf)
+6. [Python ML](https://github.com/ctanujit/lecture-notes/blob/main/ML/Python%20ML.pdf) 
 
 * **Previous Year Solved Papers for ISI and TIFR Entrance Exams**
 

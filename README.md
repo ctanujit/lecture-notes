@@ -2,7 +2,6 @@
 
 > To **Download** all the files at once, click on **<>Code** and Download ZIP ✈️ 
 
-
 ![architecture_FEWNet](https://github.com/ctanujit/lecture-notes/blob/main/Poster-1.png)
 
 > Contact Me: ctanujit@gmail.com | [LinkedIn](https://www.linkedin.com/in/ctanujit/) | [YouTube](https://www.youtube.com/@dr.tanujitchakraborty9676/videos)
